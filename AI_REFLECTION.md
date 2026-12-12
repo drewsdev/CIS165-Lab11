@@ -1,0 +1,3 @@
+I used Perplexity AI to learn more about different concepts in C++ and not really to progress my current project. I was able to learn about std::reverse. The AI stated that my reverse loop accomplishes the same goal as std::reverse. It uses iter\_swap on pairs from both ends to swap the values in the array.
+
+I traced \[1,4,9,16,9,7,4,9,11\] by hand and also traced the other values to understand how the loop works for even number arrays and also single-value arrays.
